@@ -1,0 +1,89 @@
+*
+{ 
+    margin: 0;
+}
+.LIDER
+{ 
+    display: grid;
+    grid-template-columns: 300px 300px 300px 300px;
+    grid-template-rows: 300px 300px 300px 300px;
+    gap: 20px;
+    width: 56%;
+    height: 1700px;
+    margin: auto;
+    margin-top: 200px;
+    margin-bottom: 200px;
+}
+.team1
+{ 
+    background-color:green;
+    margin-top:20px;
+}
+.team2
+{ 
+    background-color:green;
+    margin-top:20px;
+    grid-column-start:2;
+    grid-column-end: 4;
+}
+.team3
+{ 
+    background-color:green;
+    margin-top:20px;
+    grid-row-start: 3;
+    grid-row-end: 1;
+    grid-column: 4;
+}
+.team4
+{ 
+    background-color:green;
+    margin-top:20px;
+}
+.team5
+{ 
+    background-color:green;
+    margin-top:20px;
+}
+.team6
+{ 
+    background-color:green;
+    margin-top:20px;
+}
+.team7
+{ 
+    background-color:green;
+    margin-top:20px;   
+}
+.team8
+{ 
+    background-color:green;
+    margin-top:20px;
+}
+.team9
+{ 
+    background-color:green;
+    margin-top:20px;
+}
+.team10
+{ 
+    background-color:green;
+    margin-top:20px;
+}
+.team11
+{ 
+    background-color:green;
+    margin-top:20px;
+    grid-row: 4;
+    grid-column-start:1;
+    grid-column-end: 3;
+}
+.team12
+{ 
+    background-color:green;
+    margin-top:20px;
+}
+.team13
+{ 
+    background-color:green;
+    margin-top:20px;
+}
